@@ -1,0 +1,4 @@
+*.blade.php
+*.env
+/storage
+/vendor
